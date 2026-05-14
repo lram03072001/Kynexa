@@ -1,0 +1,288 @@
+.policy-page-wrapper {
+  min-height: calc(100vh - 4.5rem);
+}
+
+/* HEADER */
+
+.policy-top-header {
+  height: 6.875rem;
+
+  background: linear-gradient(
+    90deg,
+    #01499c,
+    #001936
+  );
+
+  border-top-right-radius: 1.25rem;
+  border-top-left-radius: 1.25rem;
+
+  padding: 1.5rem;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  color: white;
+}
+
+.policy-main-title {
+  font-family: TASA Orbiter;
+
+  font-size: 1.375rem;
+  font-weight: 500;
+
+  color: #ffffff;
+
+  margin-bottom: 0.5rem;
+}
+
+.policy-main-description {
+  font-family: TASA Orbiter;
+
+  font-size: 0.875rem;
+  font-weight: 400;
+
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* TOP BUTTON */
+
+.policy-create-top-btn {
+  height: 2.375rem;
+  padding: 0 1rem;
+
+  border: none;
+  border-radius: 0.625rem;
+
+  background: #1d7cf2;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  font-size: 0.8125rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+/* EMPTY STATE */
+
+.policy-empty-state {
+  height: calc(100vh - 11.375rem);
+
+  border-bottom-right-radius: 1.25rem;
+  border-bottom-left-radius: 1.25rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: #f4f4f5;
+
+  text-align: center;
+}
+
+.policy-empty-icon {
+  width: 6.875rem;
+  height: 6.875rem;
+
+  border-radius: 50%;
+
+  background: #e5e7eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 1.375rem;
+}
+
+.policy-empty-state h3 {
+  font-size: 1.375rem;
+  font-weight: 700;
+
+  color: #4b5563;
+
+  margin-bottom: 0.625rem;
+}
+
+.policy-empty-state p {
+  font-size: 0.875rem;
+
+  color: #6b7280;
+
+  max-width: 26.25rem;
+
+  line-height: 1.6;
+}
+
+/* CENTER BUTTON */
+
+.policy-create-center-btn {
+  margin-top: 1.625rem;
+
+  height: 2.625rem;
+  padding: 0 1.25rem;
+
+  border: none;
+  border-radius: 0.625rem;
+
+  background: #1d7cf2;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+/* MODAL OVERLAY */
+
+.policy-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 999;
+}
+
+/* MODAL */
+
+.policy-create-modal {
+  width: 32.5rem;
+
+  background: white;
+
+  border-radius: 0.875rem;
+
+  padding: 2.125rem 1.875rem;
+
+  position: relative;
+}
+
+/* CLOSE */
+
+.policy-close-btn {
+  position: absolute;
+
+  top: 1.125rem;
+  right: 1.125rem;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+
+  color: #111827;
+}
+
+/* TITLE */
+
+.policy-create-modal h2 {
+  text-align: center;
+
+  font-size: 1.125rem;
+  font-weight: 700;
+
+  color: #111827;
+
+  margin-bottom: 0.625rem;
+}
+
+.policy-modal-subtitle {
+  text-align: center;
+
+  font-size: 0.8125rem;
+  color: #6b7280;
+
+  margin-bottom: 1.75rem;
+}
+
+/* OPTIONS */
+
+.policy-option-list {
+  display: flex;
+  gap: 1rem;
+}
+
+/* CARD */
+
+.policy-option-card {
+  flex: 1;
+
+  min-height: 14.375rem;
+
+  border: 0.0625rem solid #dbe3ea;
+  border-radius: 0.75rem;
+
+  padding: 1.625rem 1.125rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.policy-option-card.active {
+  border: 0.125rem solid #1d7cf2;
+  background: #f4f8ff;
+}
+
+.policy-option-card:hover {
+  border-color: #1d7cf2;
+}
+
+/* ICON */
+
+.policy-option-icon {
+  width: 4.5rem;
+  height: 4.5rem;
+
+  border-radius: 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 1.125rem;
+}
+
+.policy-option-blue {
+  color: #1d7cf2;
+}
+
+/* CARD TEXT */
+
+.policy-option-card h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+
+  color: #111827;
+
+  margin-bottom: 0.625rem;
+}
+
+.policy-option-card p {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+
+  color: #6b7280;
+}

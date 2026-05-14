@@ -1,0 +1,1148 @@
+/* =========================================
+   PAGE
+========================================= */
+
+.userdetails-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  font-family: Inter, sans-serif;
+  overflow-x: hidden;
+}
+
+/* =========================================
+   TOP HEADER
+========================================= */
+
+.userdetails-topbar {
+  height: 88px;
+
+  background: linear-gradient(
+    90deg,
+    #003d91 0%,
+    #004ea9 55%,
+    #0077b6 100%
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 28px;
+
+  color: white;
+}
+
+.userdetails-profile-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.userdetails-back-btn,
+.userdetails-menu-btn {
+  width: 34px;
+  height: 34px;
+
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+
+  background: transparent;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+.userdetails-avatar {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+
+  background: white;
+  color: #003d91;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.userdetails-user-info h2 {
+  margin: 0;
+
+  font-size: 20px;
+  font-weight: 600;
+
+  color: white;
+}
+
+.userdetails-user-info p {
+  margin-top: 4px;
+
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+}
+
+.userdetails-name-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.userdetails-role-badge {
+  padding: 4px 10px;
+
+  border-radius: 999px;
+
+  background: rgba(255,255,255,0.15);
+
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* =========================================
+   TABS
+========================================= */
+
+.userdetails-tabs {
+  height: 54px;
+
+  background: white;
+
+  border-bottom: 1px solid #eaecf0;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 28px;
+
+  gap: 28px;
+}
+
+.userdetails-tabs button {
+  height: 100%;
+
+  border: none;
+  background: transparent;
+
+  position: relative;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  color: #667085;
+
+  cursor: pointer;
+}
+
+.userdetails-tabs button.active {
+  color: #004ea9;
+}
+
+.userdetails-tabs button.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 2px;
+
+  background: #004ea9;
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+.userdetails-body {
+  padding: 22px 28px;
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.userdetails-card {
+  width: 640px;
+
+  background: white;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+
+  padding: 20px;
+}
+
+.userdetails-card h4 {
+  margin-top: 0;
+  margin-bottom: 16px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #111827;
+}
+
+.userdetails-info-box {
+  background: #f9fafb;
+
+  border-radius: 10px;
+
+  padding: 22px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  row-gap: 24px;
+}
+
+.userdetails-info-item label {
+  display: block;
+
+  font-size: 11px;
+  color: #98a2b3;
+
+  margin-bottom: 6px;
+}
+
+.userdetails-info-item p {
+  margin: 0;
+
+  font-size: 13px;
+  color: #111827;
+}
+
+.userdetails-status {
+  display: inline-flex;
+  align-items: center;
+
+  height: 22px;
+
+  padding: 0 10px;
+
+  border-radius: 999px;
+
+  background: #e8f8ee;
+  color: #12b76a;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+.userdetails-group-section {
+  margin-top: 30px;
+}
+
+.userdetails-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.userdetails-table thead {
+  background: #004ea9;
+}
+
+.userdetails-table th {
+  padding: 12px;
+
+  text-align: left;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  color: white;
+}
+
+.userdetails-table td {
+  padding: 16px 12px;
+
+  border-bottom: 1px solid #edf2f7;
+
+  font-size: 13px;
+
+  color: #344054;
+}
+
+.userdetails-users-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* =========================================
+   DROPDOWN MENU
+========================================= */
+
+.userdetails-menu-wrapper {
+  position: relative;
+}
+
+.userdetails-dropdown {
+  position: absolute;
+
+  top: 44px;
+  right: 0;
+
+  width: 190px;
+
+  background: white;
+
+  border-radius: 10px;
+
+  border: 1px solid #eaecf0;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,0.1);
+
+  z-index: 1000;
+}
+
+.userdetails-dropdown button {
+  width: 100%;
+  height: 42px;
+
+  border: none;
+  background: white;
+
+  padding: 0 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 12px;
+  color: #344054;
+
+  cursor: pointer;
+}
+
+.userdetails-dropdown button:hover {
+  background: #f9fafb;
+}
+
+.userdetails-dropdown button.danger {
+  color: #ef4444;
+}
+
+/* =========================================
+   DRAWER
+========================================= */
+
+.userdetails-drawer-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+
+  z-index: 9999;
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.userdetails-drawer {
+  width: 360px;
+  height: 100vh;
+
+  background: white;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.userdetails-drawer-header {
+  height: 72px;
+
+  border-bottom: 1px solid #eaecf0;
+
+  padding: 0 22px;
+
+  display: flex;
+  align-items: center;
+}
+
+.userdetails-drawer-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+
+  color: #111827;
+}
+
+.userdetails-drawer-body {
+  flex: 1;
+
+  padding: 22px;
+}
+
+.userdetails-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+}
+
+.userdetails-input-group {
+  margin-bottom: 18px;
+}
+
+.userdetails-input-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  color: #344054;
+}
+
+.userdetails-input-group input,
+.userdetails-input-group select {
+  width: 100%;
+  height: 40px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+
+  padding: 0 12px;
+
+  font-size: 13px;
+
+  outline: none;
+}
+
+.userdetails-input-group input:disabled {
+  background: #f2f4f7;
+}
+
+.userdetails-drawer-footer {
+  height: 72px;
+
+  border-top: 1px solid #eaecf0;
+
+  padding: 0 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+}
+
+.drawer-cancel-btn {
+  height: 36px;
+  min-width: 84px;
+
+  border-radius: 8px;
+
+  border: 1px solid #2e90fa;
+
+  background: white;
+  color: #1570ef;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.drawer-save-btn {
+  height: 36px;
+  min-width: 84px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #1570ef;
+  color: white;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+/* =========================================
+   GROUP MODAL
+========================================= */
+
+.user-group-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999;
+}
+
+.user-group-modal {
+  width: 420px;
+
+  background: white;
+
+  border-radius: 8px;
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,0.18);
+
+  overflow: visible;
+}
+
+/* HEADER */
+
+.user-group-modal-header {
+  height: 56px;
+
+  padding: 0 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-group-modal-header h3 {
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #111827;
+}
+
+.user-group-modal-header button {
+  border: none;
+  background: transparent;
+
+  font-size: 18px;
+
+  cursor: pointer;
+}
+
+/* BODY */
+
+.user-group-modal-body {
+  padding: 0 18px 18px;
+}
+
+.user-group-modal-body label {
+  display: block;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  margin-bottom: 8px;
+
+  color: #111827;
+}
+
+/* =========================================
+   SEARCH DROPDOWN
+========================================= */
+
+.user-group-dropdown {
+  position: relative;
+}
+
+.user-group-dropdown-input {
+  height: 36px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 6px;
+
+  padding: 0 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: white;
+}
+
+.user-group-dropdown-input input {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-size: 12px;
+  color: #111827;
+}
+
+.user-group-dropdown-input input::placeholder {
+  color: #98a2b3;
+}
+
+.user-group-dropdown-input svg {
+  color: #667085;
+}
+
+/* DROPDOWN LIST */
+
+.user-group-dropdown-list {
+  position: absolute;
+
+  top: 40px;
+  left: 0;
+  right: 0;
+
+  background: white;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 6px;
+
+  box-shadow:
+    0 12px 24px rgba(0,0,0,0.12);
+
+  overflow: hidden;
+
+  z-index: 100;
+}
+
+.user-group-options {
+  max-height: 170px;
+  overflow-y: auto;
+}
+
+/* ITEM */
+
+.user-group-dropdown-item {
+  height: 36px;
+
+  padding: 0 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  border-bottom: 1px solid #f2f4f7;
+
+  font-size: 12px;
+
+  cursor: pointer;
+
+  background: white;
+}
+
+.user-group-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.user-group-dropdown-item:hover {
+  background: #f9fafb;
+}
+
+.user-group-dropdown-item input {
+  width: 12px;
+  height: 12px;
+
+  cursor: pointer;
+}
+
+/* DROPDOWN FOOTER */
+
+.user-group-dropdown-footer {
+  height: 50px;
+
+  border-top: 1px solid #eaecf0;
+
+  padding: 0 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 8px;
+
+  background: white;
+}
+
+.dropdown-cancel-btn {
+  height: 30px;
+  min-width: 70px;
+
+  border-radius: 6px;
+
+  border: 1px solid #2e90fa;
+
+  background: white;
+  color: #1570ef;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+.dropdown-confirm-btn {
+  height: 30px;
+  min-width: 74px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #1570ef;
+  color: white;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+/* SELECTED GROUPS */
+
+.selected-group-wrapper {
+  margin-top: 220px;
+}
+
+.selected-group-wrapper h4 {
+  font-size: 12px;
+  font-weight: 600;
+
+  margin-bottom: 10px;
+
+  color: #111827;
+}
+
+.selected-group-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.selected-group-tag {
+  height: 24px;
+
+  padding: 0 8px;
+
+  border-radius: 4px;
+
+  background: #f2f4f7;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 11px;
+  color: #344054;
+}
+
+.selected-group-tag span {
+  cursor: pointer;
+
+  font-size: 13px;
+}
+
+/* MODAL FOOTER */
+
+.user-group-modal-footer {
+  height: 62px;
+
+  border-top: 1px solid #eaecf0;
+
+  padding: 0 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+}
+
+.group-cancel-btn {
+  height: 34px;
+  min-width: 80px;
+
+  border-radius: 6px;
+
+  border: 1px solid #2e90fa;
+
+  background: white;
+  color: #1570ef;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+.group-add-btn {
+  height: 34px;
+  min-width: 80px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #1570ef;
+  color: white;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+/* =========================================
+   DEACTIVATE MODAL OVERLAY
+========================================= */
+
+.deactivate-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999;
+}
+
+/* =========================================
+   MODAL
+========================================= */
+
+.deactivate-modal {
+  width: 390px;
+
+  background: #ffffff;
+
+  border-radius: 8px;
+
+  padding: 18px 18px 16px;
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.deactivate-modal h3 {
+  margin: 0 0 10px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #111827;
+
+  line-height: 20px;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.deactivate-modal p {
+  margin: 0;
+
+  width: 320px;
+
+  font-size: 12px;
+  font-weight: 400;
+
+  line-height: 18px;
+
+  color: #667085;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.deactivate-modal-footer {
+  margin-top: 22px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  gap: 8px;
+}
+
+/* =========================================
+   CANCEL BUTTON
+========================================= */
+
+.deactivate-cancel-btn {
+  width: 62px;
+  height: 30px;
+
+  border-radius: 6px;
+
+  border: 1px solid #2e90fa;
+
+  background: #ffffff;
+
+  color: #1570ef;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.deactivate-cancel-btn:hover {
+  background: #f8fbff;
+}
+
+/* =========================================
+   CONFIRM BUTTON
+========================================= */
+
+.deactivate-confirm-btn {
+  width: 86px;
+  height: 30px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #1570ef;
+
+  color: white;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.deactivate-confirm-btn:hover {
+  background: #0f6ad8;
+}
+
+/* =========================================
+   NAME ROW
+========================================= */
+
+.userdetails-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* =========================================
+   BADGES WRAPPER
+========================================= */
+
+.userdetails-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* =========================================
+   GUEST USER BADGE
+========================================= */
+
+.userdetails-role-badge {
+  height: 16px;
+
+  padding: 0 8px;
+
+  border-radius: 999px;
+
+  background: #111111;
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 8px;
+  font-weight: 500;
+
+  line-height: 1;
+}
+
+/* =========================================
+   DEACTIVATED BADGE
+========================================= */
+
+.userdetails-deactivated-badge {
+  height: 16px;
+
+  padding: 0 8px;
+
+  border-radius: 999px;
+
+  background: #ef4444;
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 8px;
+  font-weight: 500;
+
+  line-height: 1;
+}
+
+/* =========================================
+   USER NAME
+========================================= */
+
+.userdetails-user-info h2 {
+  margin: 0;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  color: #ffffff;
+}
+
+/* =========================================
+   EMAIL
+========================================= */
+
+.userdetails-user-info p {
+  margin-top: 3px;
+
+  font-size: 10px;
+  font-weight: 400;
+
+  color: rgba(255,255,255,0.65);
+}
+
+/* =========================================
+   REMOVE USER MODAL
+========================================= */
+
+.remove-user-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999;
+}
+
+/* =========================================
+   MODAL
+========================================= */
+
+.remove-user-modal {
+  width: 390px;
+
+  background: white;
+
+  border-radius: 8px;
+
+  padding: 18px;
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.remove-user-modal h3 {
+  margin: 0 0 10px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #111827;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.remove-user-modal p {
+  margin: 0;
+
+  width: 320px;
+
+  font-size: 12px;
+  line-height: 18px;
+
+  color: #667085;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.remove-user-footer {
+  margin-top: 22px;
+
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* =========================================
+   CANCEL BUTTON
+========================================= */
+
+.remove-user-cancel-btn {
+  width: 62px;
+  height: 30px;
+
+  border-radius: 6px;
+
+  border: 1px solid #2e90fa;
+
+  background: white;
+  color: #1570ef;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+/* =========================================
+   REMOVE BUTTON
+========================================= */
+
+.remove-user-confirm-btn {
+  width: 98px;
+  height: 30px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #ef4444;
+  color: white;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+}

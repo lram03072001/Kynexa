@@ -1,0 +1,187 @@
+/* =========================================
+   MAIN CARD
+========================================= */
+
+.details-main-card {
+  width: 620px;
+
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+
+  background: white;
+
+  padding: 18px;
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.details-section-title {
+  margin: 0 0 14px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #111827;
+}
+
+/* =========================================
+   INFO BOX
+========================================= */
+
+.details-info-box {
+  background: #f8fafc;
+
+  border-radius: 8px;
+
+  padding: 18px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  row-gap: 24px;
+}
+
+.details-info-item label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-size: 11px;
+  font-weight: 400;
+
+  color: #98a2b3;
+}
+
+.details-info-item p {
+  margin: 0;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  color: #111827;
+}
+
+/* =========================================
+   STATUS
+========================================= */
+
+.details-status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 22px;
+
+  padding: 0 10px;
+
+  border-radius: 999px;
+
+  background: #e8f7ec;
+
+  color: #16a34a;
+
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* =========================================
+   GROUP CARD
+========================================= */
+
+.details-group-card {
+  margin-top: 20px;
+}
+
+.details-group-title {
+  margin: 0 0 14px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #111827;
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+.details-group-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* HEADER */
+
+.details-group-table thead tr {
+  background: #004a98;
+}
+
+.details-group-table thead th {
+  height: 38px;
+
+  padding: 0 14px;
+
+  text-align: left;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  color: white;
+}
+
+.details-group-table thead th:first-child {
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+.details-group-table thead th:last-child {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+/* BODY */
+
+.details-group-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.details-group-table tbody td {
+  height: 48px;
+
+  padding: 0 14px;
+
+  font-size: 12px;
+  font-weight: 400;
+
+  color: #111827;
+}
+
+/* USERS */
+
+.details-users-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 12px;
+}
+
+.details-users-cell svg {
+  width: 14px;
+  height: 14px;
+
+  color: #4b5563;
+}
+
+/* ACTION */
+
+.details-group-table tbody td:last-child svg {
+  width: 15px;
+  height: 15px;
+
+  color: #374151;
+
+  cursor: pointer;
+}

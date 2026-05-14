@@ -1,0 +1,77 @@
+/* index.css */
+/* @font-face {
+  font-family: SF PRO;
+  src: url("./Fonts/SFregular.OTF");
+}
+@font-face {
+  font-family: SF PRO;
+  src: url("./Fonts/SFPROMEDIUM.OTF");
+} */
+/* @font-face {
+  font-family: 'SF PRO';
+  src: url("/Fonts/SFPROSEMIBOLDITALIC.OTF") format('opentype');
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background: #021426;
+}
+
+.text-element {
+  -webkit-font-smoothing: antialiased; /* Chrome, Safari, Edge */
+  -moz-osx-font-smoothing: grayscale; /* Firefox */
+  font-smooth: always; /* Generic property */
+}
+/* FULL APP */
+
+.app-wrapper {
+  min-height: calc(100vh - 4.5rem);
+  background: #021426;
+}
+
+/* HEADER HEIGHT */
+
+.header {
+  height: 72px;
+  width: 100%;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+/* BODY SECTION */
+
+.app-body {
+  display: flex;
+  margin-top: 72px;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 88px;
+  height: calc(100vh - 72px);
+
+  position: fixed;
+  top: 72px;
+  left: 0;
+}
+
+/* MAIN CONTENT */
+
+.main-container {
+  flex: 1;
+  margin-left: 88px;
+
+  min-height: calc(100vh - 72px);
+  padding-right: 1.5rem;
+  background: #021426;
+}
